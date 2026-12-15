@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Praktikum 1 - Dasar-Dasar HTML</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+    <div id="main" class="active">
+        <h1>STT Terpadu Nurul Fikri</h1>
+        <p>Kampus Technopreneur di Indonesia</p>
+
+        
+        <img src="assets/images/LOGO STT NURUL FIKRI.jpeg" alt="Logo" width="304" height="228">
+    </div>
+
+    <hr>
+
+    <h2>Daftar Menu</h2>
+    <ol>
+        <li>Juice
+            <ul>
+                <li>Mangga : Rp. 5.000</li>
+                <li>Durian : Rp. 8.000</li>
+            </ul>
+        </li>
+        <li>Nasi Goreng
+            <ul>
+                <li>Nasi Goreng Ayam : Rp. 15.000</li>
+                <li>Nasi Goreng Seafood : Rp. 18.000</li>
+            </ul>
+        </li>
+        <li>Mie
+            <ul>
+                <li>Mie Goreng : Rp. 12.000</li>
+                <li>Mie Rebus : Rp. 12.000</li>
+            </ul>
+        </li>
+    </ol>
+
+    <hr>
+
+    <h2>Jenjang Pendidikan</h2>
+    <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Jenjang</th>
+                <th>Nama Sekolah / Kampus</th>
+                <th>Tahun</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>SD</td>
+                <td>MI Ar-Rahman</td>
+                <td>2014 - 2020</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>SMP</td>
+                <td>SMPIT Ummul Quro Depok</td>
+                <td>2020 - 2023</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>SMA</td>
+                <td>SMAS Al-Qudwah Depok</td>
+                <td>2023 - 2026</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Kuliah</td>
+                <td>STT Terpadu Nurul Fikri - Teknik Informatika</td>
+                <td>2026 - sekarang</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>Form Data Anak</h2>
+    <form>
+        <input type="text" name="anak" placeholder="Nama Anak" autofocus>
+        <br><br>
+        <input type="number" name="umur" min="0" max="20" placeholder="Umur Anak">
+        <br><br>
+        <textarea name="deskripsi" placeholder="Tulis Deskripsi Anak Anda"></textarea>
+        <br><br>
+        <input type="submit" value="Kirim">
+    </form>
+
+</body>
+</html>
